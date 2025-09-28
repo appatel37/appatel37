@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I'm Aryan Patel  
 
-<!--
-**appatel37/appatel37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring AI/ML Engineer | 📍 Based in Saskatchewan, Canada  
 
-Here are some ideas to get you started:
+🔹 Currently learning **Python & Math Foundations for ML**  
+🔹 Building projects from the **100 Days of Code** bootcamp  
+🔹 Exploring **Machine Learning with Scikit-Learn** next  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Skills
+- **Languages:** Python, SQL  
+- **Libraries:** NumPy, Pandas, Matplotlib, scikit-learn (in progress)  
+- **Concepts:** Linear Algebra, Probability, Gradient Descent  
+- **Other:** Git, GitHub, Jupyter Notebooks  
+
+---
+
+## 📂 Featured Projects
+- [100 Days of Code – Python Bootcamp](https://github.com/appatel37/100-days-of-code)  
+  Beginner Python projects (Band Name Generator, Password Generator, Hangman, etc.).  
+- [Math for ML](https://github.com/appatel37/math-for-ml)  
+  Jupyter notebooks covering Linear Algebra, Calculus, Probability & Optimization.  
+
+---
+
+## 📫 Connect
+- LinkedIn:  https://www.linkedin.com/in/aryanpatel2602/
+- Email: aryanpatel2602@gmail.com  
